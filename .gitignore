@@ -914,4 +914,10 @@ config/database.yml
 *.tar
 *.zip
 
+# Next.js specific
+.next
+out
+*.tsbuildinfo
+next-env.d.ts
+
 # ===== END =====
